@@ -2,6 +2,8 @@
 Resources from our talk at DEF CON 33 on securing agentic AI systems.
 
 # Slides
+[Beyond Digital Assistants](./Beyond-Assistants-DC33.pdf)
+
 
 # Resources
 - [OWASP AI Exchange](https://owaspai.org)
